@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HRM Portal — Login</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="login-page">
+  <div class="login-card">
+    <div class="login-logo">
+      <span class="logo-icon">👥</span>
+      <h1>HRM Portal</h1>
+      <p>Human Resource Management System</p>
+    </div>
+    <div id="error-msg" class="error-msg hidden"></div>
+    <div class="form-group">
+      <label for="username">Username</label>
+      <input type="text" id="username" placeholder="Enter your username" />
+    </div>
+    <div class="form-group">
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter your password" />
+    </div>
+    <button class="btn btn-primary btn-full" onclick="login()">Login</button>
+    <div class="demo-accounts">
+      <p><strong>Demo Accounts:</strong></p>
+      <p>Admin: <code>admin</code> / <code>admin123</code></p>
+      <p>Employee: <code>alice</code> / <code>emp123</code></p>
+      <p>Employee: <code>bob</code> / <code>emp123</code></p>
+      <p>Employee: <code>carol</code> / <code>emp123</code></p>
+    </div>
+  </div>
+  <script src="js/auth.js"></script>
+</body>
+</html>
